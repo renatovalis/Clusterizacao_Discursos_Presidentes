@@ -1,0 +1,37 @@
+{
+  "modelo_embedding": "E5-small",
+  "discursos": {
+    "espaco": "PCA 32 / local 12",
+    "min_samples": 4,
+    "quantil": 0.18,
+    "eps": 0.7692564249038696,
+    "grupos": 212,
+    "grupos_com_10": 55,
+    "cobertura": 0.4131984745481678,
+    "maior_grupo_n": 262,
+    "cobertura_grupos_com_10": 0.29315204775327475,
+    "concentracao": 0.10513643659711075,
+    "cobertura_fora_do_maior": 0.3697562593268115,
+    "silhueta": -0.060850728303194046,
+    "pontuacao_preliminar": 0.3412879084396326,
+    "estabilidade_eps": 0.48940060771959193,
+    "pontuacao_final": 0.48810809075551015
+  },
+  "passagens": {
+    "espaco": "PCA 32 / local 12",
+    "min_samples": 4,
+    "quantil": 0.18,
+    "eps": 0.7723623418807983,
+    "grupos": 123,
+    "grupos_com_10": 30,
+    "cobertura": 0.4122893954410307,
+    "maior_grupo_n": 75,
+    "cobertura_grupos_com_10": 0.2590023125206475,
+    "concentracao": 0.06009615384615385,
+    "cobertura_fora_do_maior": 0.3875123885034688,
+    "silhueta": -0.021282397210597992,
+    "pontuacao_preliminar": 0.3533078087749959,
+    "estabilidade_eps": 0.5004556084798725,
+    "pontuacao_final": 0.5034444913189576
+  }
+}

@@ -1,0 +1,289 @@
+﻿modelo,ordem,id_consulta,presidente_consulta,classe_consulta,id_vizinho,presidente_vizinho,classe_vizinho,acerto
+E5-small,1,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,c47d952f0205e681,FHC,Inauguração de fábrica,True
+E5-small,2,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,7577ab440a579fc8,Dilma,Inauguração de fábrica,True
+E5-small,3,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,46813df37dc0fadd,Lula,Inauguração de fábrica,True
+E5-small,1,68b33dce23fef127,Sarney,Inauguração hospitalar,c47d952f0205e681,FHC,Inauguração de fábrica,False
+E5-small,2,68b33dce23fef127,Sarney,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+E5-small,3,68b33dce23fef127,Sarney,Inauguração hospitalar,e30769910a70f162,Temer,Assembleia Geral da ONU,False
+E5-small,1,dc83a835fdc88d71,Sarney,Inauguração hospitalar,9aa012b260714630,FHC,Inauguração de fábrica,False
+E5-small,2,dc83a835fdc88d71,Sarney,Inauguração hospitalar,fe00ada9017e7792,Dilma,Inauguração hospitalar,True
+E5-small,3,dc83a835fdc88d71,Sarney,Inauguração hospitalar,8bf672fdfd0e858e,Lula,Inauguração hospitalar,True
+E5-small,1,1dfb34fd40b43a62,Collor,Posse presidencial,bcd43e047a2c59c4,Lula,Posse presidencial,True
+E5-small,2,1dfb34fd40b43a62,Collor,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+E5-small,3,1dfb34fd40b43a62,Collor,Posse presidencial,d1ed232f5193937b,FHC,Posse presidencial,True
+E5-small,1,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,f18eece6d04c149b,Lula,Assembleia Geral da ONU,True
+E5-small,2,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,True
+E5-small,3,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,e30769910a70f162,Temer,Assembleia Geral da ONU,True
+E5-small,1,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,30aef590230b93da,Lula,Cúpula do Mercosul,True
+E5-small,2,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+E5-small,3,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+E5-small,1,2bfd7a6421569e5a,FHC,Posse presidencial,be147b1f4882b40e,Bolsonaro,Posse presidencial,True
+E5-small,2,2bfd7a6421569e5a,FHC,Posse presidencial,bcd43e047a2c59c4,Lula,Posse presidencial,True
+E5-small,3,2bfd7a6421569e5a,FHC,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+E5-small,1,c82f103626d4cfd4,FHC,Inauguração hospitalar,c6ad525d93c99e7d,Lula,Inauguração de fábrica,False
+E5-small,2,c82f103626d4cfd4,FHC,Inauguração hospitalar,46813df37dc0fadd,Lula,Inauguração de fábrica,False
+E5-small,3,c82f103626d4cfd4,FHC,Inauguração hospitalar,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,False
+E5-small,1,c47d952f0205e681,FHC,Inauguração de fábrica,c6ad525d93c99e7d,Lula,Inauguração de fábrica,True
+E5-small,2,c47d952f0205e681,FHC,Inauguração de fábrica,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,True
+E5-small,3,c47d952f0205e681,FHC,Inauguração de fábrica,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,False
+E5-small,1,9aa012b260714630,FHC,Inauguração de fábrica,064b438a81e3fc16,Dilma,Inauguração hospitalar,False
+E5-small,2,9aa012b260714630,FHC,Inauguração de fábrica,8bf672fdfd0e858e,Lula,Inauguração hospitalar,False
+E5-small,3,9aa012b260714630,FHC,Inauguração de fábrica,dc83a835fdc88d71,Sarney,Inauguração hospitalar,False
+E5-small,1,d1ed232f5193937b,FHC,Posse presidencial,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,False
+E5-small,2,d1ed232f5193937b,FHC,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+E5-small,3,d1ed232f5193937b,FHC,Posse presidencial,f18eece6d04c149b,Lula,Assembleia Geral da ONU,False
+E5-small,1,34d0a1adf16dafab,FHC,Inauguração hospitalar,c6ad525d93c99e7d,Lula,Inauguração de fábrica,False
+E5-small,2,34d0a1adf16dafab,FHC,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+E5-small,3,34d0a1adf16dafab,FHC,Inauguração hospitalar,46813df37dc0fadd,Lula,Inauguração de fábrica,False
+E5-small,1,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+E5-small,2,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,True
+E5-small,3,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,30aef590230b93da,Lula,Cúpula do Mercosul,True
+E5-small,1,bcd43e047a2c59c4,Lula,Posse presidencial,be147b1f4882b40e,Bolsonaro,Posse presidencial,True
+E5-small,2,bcd43e047a2c59c4,Lula,Posse presidencial,2bfd7a6421569e5a,FHC,Posse presidencial,True
+E5-small,3,bcd43e047a2c59c4,Lula,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+E5-small,1,8bf672fdfd0e858e,Lula,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+E5-small,2,8bf672fdfd0e858e,Lula,Inauguração hospitalar,7577ab440a579fc8,Dilma,Inauguração de fábrica,False
+E5-small,3,8bf672fdfd0e858e,Lula,Inauguração hospitalar,9aa012b260714630,FHC,Inauguração de fábrica,False
+E5-small,1,c6ad525d93c99e7d,Lula,Inauguração de fábrica,34d0a1adf16dafab,FHC,Inauguração hospitalar,False
+E5-small,2,c6ad525d93c99e7d,Lula,Inauguração de fábrica,c82f103626d4cfd4,FHC,Inauguração hospitalar,False
+E5-small,3,c6ad525d93c99e7d,Lula,Inauguração de fábrica,7577ab440a579fc8,Dilma,Inauguração de fábrica,True
+E5-small,1,710e4c5b32eca776,Lula,Cúpula do Mercosul,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,True
+E5-small,2,710e4c5b32eca776,Lula,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+E5-small,3,710e4c5b32eca776,Lula,Cúpula do Mercosul,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,True
+E5-small,1,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+E5-small,2,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,fe00ada9017e7792,Dilma,Inauguração hospitalar,True
+E5-small,3,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,34d0a1adf16dafab,FHC,Inauguração hospitalar,True
+E5-small,1,30aef590230b93da,Lula,Cúpula do Mercosul,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,True
+E5-small,2,30aef590230b93da,Lula,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+E5-small,3,30aef590230b93da,Lula,Cúpula do Mercosul,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,True
+E5-small,1,46813df37dc0fadd,Lula,Inauguração de fábrica,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,False
+E5-small,2,46813df37dc0fadd,Lula,Inauguração de fábrica,34d0a1adf16dafab,FHC,Inauguração hospitalar,False
+E5-small,3,46813df37dc0fadd,Lula,Inauguração de fábrica,064b438a81e3fc16,Dilma,Inauguração hospitalar,False
+E5-small,1,f18eece6d04c149b,Lula,Assembleia Geral da ONU,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,True
+E5-small,2,f18eece6d04c149b,Lula,Assembleia Geral da ONU,e30769910a70f162,Temer,Assembleia Geral da ONU,True
+E5-small,3,f18eece6d04c149b,Lula,Assembleia Geral da ONU,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,True
+E5-small,1,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,f18eece6d04c149b,Lula,Assembleia Geral da ONU,True
+E5-small,2,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,d1ed232f5193937b,FHC,Posse presidencial,False
+E5-small,3,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,e30769910a70f162,Temer,Assembleia Geral da ONU,True
+E5-small,1,064b438a81e3fc16,Dilma,Inauguração hospitalar,34d0a1adf16dafab,FHC,Inauguração hospitalar,True
+E5-small,2,064b438a81e3fc16,Dilma,Inauguração hospitalar,46813df37dc0fadd,Lula,Inauguração de fábrica,False
+E5-small,3,064b438a81e3fc16,Dilma,Inauguração hospitalar,9aa012b260714630,FHC,Inauguração de fábrica,False
+E5-small,1,7577ab440a579fc8,Dilma,Inauguração de fábrica,c6ad525d93c99e7d,Lula,Inauguração de fábrica,True
+E5-small,2,7577ab440a579fc8,Dilma,Inauguração de fábrica,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,True
+E5-small,3,7577ab440a579fc8,Dilma,Inauguração de fábrica,34d0a1adf16dafab,FHC,Inauguração hospitalar,False
+E5-small,1,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,True
+E5-small,2,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+E5-small,3,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+E5-small,1,fe00ada9017e7792,Dilma,Inauguração hospitalar,34d0a1adf16dafab,FHC,Inauguração hospitalar,True
+E5-small,2,fe00ada9017e7792,Dilma,Inauguração hospitalar,dc83a835fdc88d71,Sarney,Inauguração hospitalar,True
+E5-small,3,fe00ada9017e7792,Dilma,Inauguração hospitalar,c6ad525d93c99e7d,Lula,Inauguração de fábrica,False
+E5-small,1,1bf090fe5efbdd40,Dilma,Posse presidencial,be147b1f4882b40e,Bolsonaro,Posse presidencial,True
+E5-small,2,1bf090fe5efbdd40,Dilma,Posse presidencial,d1ed232f5193937b,FHC,Posse presidencial,True
+E5-small,3,1bf090fe5efbdd40,Dilma,Posse presidencial,2bfd7a6421569e5a,FHC,Posse presidencial,True
+E5-small,1,e30769910a70f162,Temer,Assembleia Geral da ONU,f18eece6d04c149b,Lula,Assembleia Geral da ONU,True
+E5-small,2,e30769910a70f162,Temer,Assembleia Geral da ONU,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,True
+E5-small,3,e30769910a70f162,Temer,Assembleia Geral da ONU,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,True
+E5-small,1,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+E5-small,2,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,True
+E5-small,3,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+E5-small,1,be147b1f4882b40e,Bolsonaro,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+E5-small,2,be147b1f4882b40e,Bolsonaro,Posse presidencial,2bfd7a6421569e5a,FHC,Posse presidencial,True
+E5-small,3,be147b1f4882b40e,Bolsonaro,Posse presidencial,bcd43e047a2c59c4,Lula,Posse presidencial,True
+E5-small,1,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,True
+E5-small,2,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+E5-small,3,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,30aef590230b93da,Lula,Cúpula do Mercosul,True
+E5-small,1,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,e30769910a70f162,Temer,Assembleia Geral da ONU,True
+E5-small,2,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,46813df37dc0fadd,Lula,Inauguração de fábrica,False
+E5-small,3,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,bcd43e047a2c59c4,Lula,Posse presidencial,False
+BGE-M3,1,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,7577ab440a579fc8,Dilma,Inauguração de fábrica,True
+BGE-M3,2,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,False
+BGE-M3,3,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,be147b1f4882b40e,Bolsonaro,Posse presidencial,False
+BGE-M3,1,68b33dce23fef127,Sarney,Inauguração hospitalar,c47d952f0205e681,FHC,Inauguração de fábrica,False
+BGE-M3,2,68b33dce23fef127,Sarney,Inauguração hospitalar,c82f103626d4cfd4,FHC,Inauguração hospitalar,True
+BGE-M3,3,68b33dce23fef127,Sarney,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+BGE-M3,1,dc83a835fdc88d71,Sarney,Inauguração hospitalar,fe00ada9017e7792,Dilma,Inauguração hospitalar,True
+BGE-M3,2,dc83a835fdc88d71,Sarney,Inauguração hospitalar,9aa012b260714630,FHC,Inauguração de fábrica,False
+BGE-M3,3,dc83a835fdc88d71,Sarney,Inauguração hospitalar,8bf672fdfd0e858e,Lula,Inauguração hospitalar,True
+BGE-M3,1,1dfb34fd40b43a62,Collor,Posse presidencial,d1ed232f5193937b,FHC,Posse presidencial,True
+BGE-M3,2,1dfb34fd40b43a62,Collor,Posse presidencial,bcd43e047a2c59c4,Lula,Posse presidencial,True
+BGE-M3,3,1dfb34fd40b43a62,Collor,Posse presidencial,2bfd7a6421569e5a,FHC,Posse presidencial,True
+BGE-M3,1,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,True
+BGE-M3,2,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,f18eece6d04c149b,Lula,Assembleia Geral da ONU,True
+BGE-M3,3,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,bcd43e047a2c59c4,Lula,Posse presidencial,False
+BGE-M3,1,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+BGE-M3,2,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,True
+BGE-M3,3,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,30aef590230b93da,Lula,Cúpula do Mercosul,True
+BGE-M3,1,2bfd7a6421569e5a,FHC,Posse presidencial,bcd43e047a2c59c4,Lula,Posse presidencial,True
+BGE-M3,2,2bfd7a6421569e5a,FHC,Posse presidencial,be147b1f4882b40e,Bolsonaro,Posse presidencial,True
+BGE-M3,3,2bfd7a6421569e5a,FHC,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+BGE-M3,1,c82f103626d4cfd4,FHC,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+BGE-M3,2,c82f103626d4cfd4,FHC,Inauguração hospitalar,8bf672fdfd0e858e,Lula,Inauguração hospitalar,True
+BGE-M3,3,c82f103626d4cfd4,FHC,Inauguração hospitalar,68b33dce23fef127,Sarney,Inauguração hospitalar,True
+BGE-M3,1,c47d952f0205e681,FHC,Inauguração de fábrica,8bf672fdfd0e858e,Lula,Inauguração hospitalar,False
+BGE-M3,2,c47d952f0205e681,FHC,Inauguração de fábrica,c6ad525d93c99e7d,Lula,Inauguração de fábrica,True
+BGE-M3,3,c47d952f0205e681,FHC,Inauguração de fábrica,7577ab440a579fc8,Dilma,Inauguração de fábrica,True
+BGE-M3,1,9aa012b260714630,FHC,Inauguração de fábrica,064b438a81e3fc16,Dilma,Inauguração hospitalar,False
+BGE-M3,2,9aa012b260714630,FHC,Inauguração de fábrica,8bf672fdfd0e858e,Lula,Inauguração hospitalar,False
+BGE-M3,3,9aa012b260714630,FHC,Inauguração de fábrica,46813df37dc0fadd,Lula,Inauguração de fábrica,True
+BGE-M3,1,d1ed232f5193937b,FHC,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+BGE-M3,2,d1ed232f5193937b,FHC,Posse presidencial,bcd43e047a2c59c4,Lula,Posse presidencial,True
+BGE-M3,3,d1ed232f5193937b,FHC,Posse presidencial,1dfb34fd40b43a62,Collor,Posse presidencial,True
+BGE-M3,1,34d0a1adf16dafab,FHC,Inauguração hospitalar,fe00ada9017e7792,Dilma,Inauguração hospitalar,True
+BGE-M3,2,34d0a1adf16dafab,FHC,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+BGE-M3,3,34d0a1adf16dafab,FHC,Inauguração hospitalar,8bf672fdfd0e858e,Lula,Inauguração hospitalar,True
+BGE-M3,1,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,30aef590230b93da,Lula,Cúpula do Mercosul,True
+BGE-M3,2,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,True
+BGE-M3,3,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+BGE-M3,1,bcd43e047a2c59c4,Lula,Posse presidencial,2bfd7a6421569e5a,FHC,Posse presidencial,True
+BGE-M3,2,bcd43e047a2c59c4,Lula,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+BGE-M3,3,bcd43e047a2c59c4,Lula,Posse presidencial,d1ed232f5193937b,FHC,Posse presidencial,True
+BGE-M3,1,8bf672fdfd0e858e,Lula,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+BGE-M3,2,8bf672fdfd0e858e,Lula,Inauguração hospitalar,c47d952f0205e681,FHC,Inauguração de fábrica,False
+BGE-M3,3,8bf672fdfd0e858e,Lula,Inauguração hospitalar,34d0a1adf16dafab,FHC,Inauguração hospitalar,True
+BGE-M3,1,c6ad525d93c99e7d,Lula,Inauguração de fábrica,c47d952f0205e681,FHC,Inauguração de fábrica,True
+BGE-M3,2,c6ad525d93c99e7d,Lula,Inauguração de fábrica,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,False
+BGE-M3,3,c6ad525d93c99e7d,Lula,Inauguração de fábrica,7577ab440a579fc8,Dilma,Inauguração de fábrica,True
+BGE-M3,1,710e4c5b32eca776,Lula,Cúpula do Mercosul,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,True
+BGE-M3,2,710e4c5b32eca776,Lula,Cúpula do Mercosul,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,True
+BGE-M3,3,710e4c5b32eca776,Lula,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+BGE-M3,1,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,fe00ada9017e7792,Dilma,Inauguração hospitalar,True
+BGE-M3,2,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+BGE-M3,3,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,34d0a1adf16dafab,FHC,Inauguração hospitalar,True
+BGE-M3,1,30aef590230b93da,Lula,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+BGE-M3,2,30aef590230b93da,Lula,Cúpula do Mercosul,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,True
+BGE-M3,3,30aef590230b93da,Lula,Cúpula do Mercosul,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,True
+BGE-M3,1,46813df37dc0fadd,Lula,Inauguração de fábrica,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,False
+BGE-M3,2,46813df37dc0fadd,Lula,Inauguração de fábrica,c47d952f0205e681,FHC,Inauguração de fábrica,True
+BGE-M3,3,46813df37dc0fadd,Lula,Inauguração de fábrica,1bf090fe5efbdd40,Dilma,Posse presidencial,False
+BGE-M3,1,f18eece6d04c149b,Lula,Assembleia Geral da ONU,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,True
+BGE-M3,2,f18eece6d04c149b,Lula,Assembleia Geral da ONU,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,True
+BGE-M3,3,f18eece6d04c149b,Lula,Assembleia Geral da ONU,e30769910a70f162,Temer,Assembleia Geral da ONU,True
+BGE-M3,1,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,f18eece6d04c149b,Lula,Assembleia Geral da ONU,True
+BGE-M3,2,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,True
+BGE-M3,3,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,bcd43e047a2c59c4,Lula,Posse presidencial,False
+BGE-M3,1,064b438a81e3fc16,Dilma,Inauguração hospitalar,34d0a1adf16dafab,FHC,Inauguração hospitalar,True
+BGE-M3,2,064b438a81e3fc16,Dilma,Inauguração hospitalar,c82f103626d4cfd4,FHC,Inauguração hospitalar,True
+BGE-M3,3,064b438a81e3fc16,Dilma,Inauguração hospitalar,8bf672fdfd0e858e,Lula,Inauguração hospitalar,True
+BGE-M3,1,7577ab440a579fc8,Dilma,Inauguração de fábrica,8bf672fdfd0e858e,Lula,Inauguração hospitalar,False
+BGE-M3,2,7577ab440a579fc8,Dilma,Inauguração de fábrica,c47d952f0205e681,FHC,Inauguração de fábrica,True
+BGE-M3,3,7577ab440a579fc8,Dilma,Inauguração de fábrica,c6ad525d93c99e7d,Lula,Inauguração de fábrica,True
+BGE-M3,1,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,True
+BGE-M3,2,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+BGE-M3,3,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,True
+BGE-M3,1,fe00ada9017e7792,Dilma,Inauguração hospitalar,34d0a1adf16dafab,FHC,Inauguração hospitalar,True
+BGE-M3,2,fe00ada9017e7792,Dilma,Inauguração hospitalar,8bf672fdfd0e858e,Lula,Inauguração hospitalar,True
+BGE-M3,3,fe00ada9017e7792,Dilma,Inauguração hospitalar,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,False
+BGE-M3,1,1bf090fe5efbdd40,Dilma,Posse presidencial,d1ed232f5193937b,FHC,Posse presidencial,True
+BGE-M3,2,1bf090fe5efbdd40,Dilma,Posse presidencial,bcd43e047a2c59c4,Lula,Posse presidencial,True
+BGE-M3,3,1bf090fe5efbdd40,Dilma,Posse presidencial,2bfd7a6421569e5a,FHC,Posse presidencial,True
+BGE-M3,1,e30769910a70f162,Temer,Assembleia Geral da ONU,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,True
+BGE-M3,2,e30769910a70f162,Temer,Assembleia Geral da ONU,f18eece6d04c149b,Lula,Assembleia Geral da ONU,True
+BGE-M3,3,e30769910a70f162,Temer,Assembleia Geral da ONU,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,True
+BGE-M3,1,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+BGE-M3,2,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,30aef590230b93da,Lula,Cúpula do Mercosul,True
+BGE-M3,3,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,True
+BGE-M3,1,be147b1f4882b40e,Bolsonaro,Posse presidencial,2bfd7a6421569e5a,FHC,Posse presidencial,True
+BGE-M3,2,be147b1f4882b40e,Bolsonaro,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+BGE-M3,3,be147b1f4882b40e,Bolsonaro,Posse presidencial,bcd43e047a2c59c4,Lula,Posse presidencial,True
+BGE-M3,1,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,30aef590230b93da,Lula,Cúpula do Mercosul,True
+BGE-M3,2,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,True
+BGE-M3,3,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+BGE-M3,1,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,1bf090fe5efbdd40,Dilma,Posse presidencial,False
+BGE-M3,2,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,bcd43e047a2c59c4,Lula,Posse presidencial,False
+BGE-M3,3,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,2bfd7a6421569e5a,FHC,Posse presidencial,False
+BERTimbau-NLI,1,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,be147b1f4882b40e,Bolsonaro,Posse presidencial,False
+BERTimbau-NLI,2,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,c47d952f0205e681,FHC,Inauguração de fábrica,True
+BERTimbau-NLI,3,bdc80a34c6c189cb,Sarney,Inauguração de fábrica,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,False
+BERTimbau-NLI,1,68b33dce23fef127,Sarney,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+BERTimbau-NLI,2,68b33dce23fef127,Sarney,Inauguração hospitalar,c47d952f0205e681,FHC,Inauguração de fábrica,False
+BERTimbau-NLI,3,68b33dce23fef127,Sarney,Inauguração hospitalar,c82f103626d4cfd4,FHC,Inauguração hospitalar,True
+BERTimbau-NLI,1,dc83a835fdc88d71,Sarney,Inauguração hospitalar,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,True
+BERTimbau-NLI,2,dc83a835fdc88d71,Sarney,Inauguração hospitalar,9aa012b260714630,FHC,Inauguração de fábrica,False
+BERTimbau-NLI,3,dc83a835fdc88d71,Sarney,Inauguração hospitalar,fe00ada9017e7792,Dilma,Inauguração hospitalar,True
+BERTimbau-NLI,1,1dfb34fd40b43a62,Collor,Posse presidencial,be147b1f4882b40e,Bolsonaro,Posse presidencial,True
+BERTimbau-NLI,2,1dfb34fd40b43a62,Collor,Posse presidencial,d1ed232f5193937b,FHC,Posse presidencial,True
+BERTimbau-NLI,3,1dfb34fd40b43a62,Collor,Posse presidencial,2bfd7a6421569e5a,FHC,Posse presidencial,True
+BERTimbau-NLI,1,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,30aef590230b93da,Lula,Cúpula do Mercosul,False
+BERTimbau-NLI,2,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,False
+BERTimbau-NLI,3,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,e30769910a70f162,Temer,Assembleia Geral da ONU,True
+BERTimbau-NLI,1,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+BERTimbau-NLI,2,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,30aef590230b93da,Lula,Cúpula do Mercosul,True
+BERTimbau-NLI,3,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,True
+BERTimbau-NLI,1,2bfd7a6421569e5a,FHC,Posse presidencial,be147b1f4882b40e,Bolsonaro,Posse presidencial,True
+BERTimbau-NLI,2,2bfd7a6421569e5a,FHC,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+BERTimbau-NLI,3,2bfd7a6421569e5a,FHC,Posse presidencial,bcd43e047a2c59c4,Lula,Posse presidencial,True
+BERTimbau-NLI,1,c82f103626d4cfd4,FHC,Inauguração hospitalar,68b33dce23fef127,Sarney,Inauguração hospitalar,True
+BERTimbau-NLI,2,c82f103626d4cfd4,FHC,Inauguração hospitalar,fe00ada9017e7792,Dilma,Inauguração hospitalar,True
+BERTimbau-NLI,3,c82f103626d4cfd4,FHC,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+BERTimbau-NLI,1,c47d952f0205e681,FHC,Inauguração de fábrica,7577ab440a579fc8,Dilma,Inauguração de fábrica,True
+BERTimbau-NLI,2,c47d952f0205e681,FHC,Inauguração de fábrica,c6ad525d93c99e7d,Lula,Inauguração de fábrica,True
+BERTimbau-NLI,3,c47d952f0205e681,FHC,Inauguração de fábrica,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,False
+BERTimbau-NLI,1,9aa012b260714630,FHC,Inauguração de fábrica,dc83a835fdc88d71,Sarney,Inauguração hospitalar,False
+BERTimbau-NLI,2,9aa012b260714630,FHC,Inauguração de fábrica,064b438a81e3fc16,Dilma,Inauguração hospitalar,False
+BERTimbau-NLI,3,9aa012b260714630,FHC,Inauguração de fábrica,8bf672fdfd0e858e,Lula,Inauguração hospitalar,False
+BERTimbau-NLI,1,d1ed232f5193937b,FHC,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+BERTimbau-NLI,2,d1ed232f5193937b,FHC,Posse presidencial,be147b1f4882b40e,Bolsonaro,Posse presidencial,True
+BERTimbau-NLI,3,d1ed232f5193937b,FHC,Posse presidencial,bcd43e047a2c59c4,Lula,Posse presidencial,True
+BERTimbau-NLI,1,34d0a1adf16dafab,FHC,Inauguração hospitalar,064b438a81e3fc16,Dilma,Inauguração hospitalar,True
+BERTimbau-NLI,2,34d0a1adf16dafab,FHC,Inauguração hospitalar,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,True
+BERTimbau-NLI,3,34d0a1adf16dafab,FHC,Inauguração hospitalar,fe00ada9017e7792,Dilma,Inauguração hospitalar,True
+BERTimbau-NLI,1,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+BERTimbau-NLI,2,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,30aef590230b93da,Lula,Cúpula do Mercosul,True
+BERTimbau-NLI,3,d7eb6195d9b5a99b,FHC,Cúpula do Mercosul,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,True
+BERTimbau-NLI,1,bcd43e047a2c59c4,Lula,Posse presidencial,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,False
+BERTimbau-NLI,2,bcd43e047a2c59c4,Lula,Posse presidencial,d1ed232f5193937b,FHC,Posse presidencial,True
+BERTimbau-NLI,3,bcd43e047a2c59c4,Lula,Posse presidencial,be147b1f4882b40e,Bolsonaro,Posse presidencial,True
+BERTimbau-NLI,1,8bf672fdfd0e858e,Lula,Inauguração hospitalar,9aa012b260714630,FHC,Inauguração de fábrica,False
+BERTimbau-NLI,2,8bf672fdfd0e858e,Lula,Inauguração hospitalar,7577ab440a579fc8,Dilma,Inauguração de fábrica,False
+BERTimbau-NLI,3,8bf672fdfd0e858e,Lula,Inauguração hospitalar,c47d952f0205e681,FHC,Inauguração de fábrica,False
+BERTimbau-NLI,1,c6ad525d93c99e7d,Lula,Inauguração de fábrica,7577ab440a579fc8,Dilma,Inauguração de fábrica,True
+BERTimbau-NLI,2,c6ad525d93c99e7d,Lula,Inauguração de fábrica,c47d952f0205e681,FHC,Inauguração de fábrica,True
+BERTimbau-NLI,3,c6ad525d93c99e7d,Lula,Inauguração de fábrica,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,False
+BERTimbau-NLI,1,710e4c5b32eca776,Lula,Cúpula do Mercosul,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,True
+BERTimbau-NLI,2,710e4c5b32eca776,Lula,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+BERTimbau-NLI,3,710e4c5b32eca776,Lula,Cúpula do Mercosul,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,True
+BERTimbau-NLI,1,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,34d0a1adf16dafab,FHC,Inauguração hospitalar,True
+BERTimbau-NLI,2,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,dc83a835fdc88d71,Sarney,Inauguração hospitalar,True
+BERTimbau-NLI,3,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,fe00ada9017e7792,Dilma,Inauguração hospitalar,True
+BERTimbau-NLI,1,30aef590230b93da,Lula,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+BERTimbau-NLI,2,30aef590230b93da,Lula,Cúpula do Mercosul,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,True
+BERTimbau-NLI,3,30aef590230b93da,Lula,Cúpula do Mercosul,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,True
+BERTimbau-NLI,1,46813df37dc0fadd,Lula,Inauguração de fábrica,fe00ada9017e7792,Dilma,Inauguração hospitalar,False
+BERTimbau-NLI,2,46813df37dc0fadd,Lula,Inauguração de fábrica,c82f103626d4cfd4,FHC,Inauguração hospitalar,False
+BERTimbau-NLI,3,46813df37dc0fadd,Lula,Inauguração de fábrica,9aa012b260714630,FHC,Inauguração de fábrica,True
+BERTimbau-NLI,1,f18eece6d04c149b,Lula,Assembleia Geral da ONU,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,True
+BERTimbau-NLI,2,f18eece6d04c149b,Lula,Assembleia Geral da ONU,e30769910a70f162,Temer,Assembleia Geral da ONU,True
+BERTimbau-NLI,3,f18eece6d04c149b,Lula,Assembleia Geral da ONU,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,True
+BERTimbau-NLI,1,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,f18eece6d04c149b,Lula,Assembleia Geral da ONU,True
+BERTimbau-NLI,2,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,False
+BERTimbau-NLI,3,eef278bc78c5edad,Dilma,Assembleia Geral da ONU,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,False
+BERTimbau-NLI,1,064b438a81e3fc16,Dilma,Inauguração hospitalar,34d0a1adf16dafab,FHC,Inauguração hospitalar,True
+BERTimbau-NLI,2,064b438a81e3fc16,Dilma,Inauguração hospitalar,9aa012b260714630,FHC,Inauguração de fábrica,False
+BERTimbau-NLI,3,064b438a81e3fc16,Dilma,Inauguração hospitalar,c47d952f0205e681,FHC,Inauguração de fábrica,False
+BERTimbau-NLI,1,7577ab440a579fc8,Dilma,Inauguração de fábrica,c47d952f0205e681,FHC,Inauguração de fábrica,True
+BERTimbau-NLI,2,7577ab440a579fc8,Dilma,Inauguração de fábrica,c6ad525d93c99e7d,Lula,Inauguração de fábrica,True
+BERTimbau-NLI,3,7577ab440a579fc8,Dilma,Inauguração de fábrica,8bf672fdfd0e858e,Lula,Inauguração hospitalar,False
+BERTimbau-NLI,1,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,True
+BERTimbau-NLI,2,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+BERTimbau-NLI,3,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,True
+BERTimbau-NLI,1,fe00ada9017e7792,Dilma,Inauguração hospitalar,34d0a1adf16dafab,FHC,Inauguração hospitalar,True
+BERTimbau-NLI,2,fe00ada9017e7792,Dilma,Inauguração hospitalar,6d33a8cf62d64c3c,Lula,Inauguração hospitalar,True
+BERTimbau-NLI,3,fe00ada9017e7792,Dilma,Inauguração hospitalar,dc83a835fdc88d71,Sarney,Inauguração hospitalar,True
+BERTimbau-NLI,1,1bf090fe5efbdd40,Dilma,Posse presidencial,d1ed232f5193937b,FHC,Posse presidencial,True
+BERTimbau-NLI,2,1bf090fe5efbdd40,Dilma,Posse presidencial,be147b1f4882b40e,Bolsonaro,Posse presidencial,True
+BERTimbau-NLI,3,1bf090fe5efbdd40,Dilma,Posse presidencial,2bfd7a6421569e5a,FHC,Posse presidencial,True
+BERTimbau-NLI,1,e30769910a70f162,Temer,Assembleia Geral da ONU,f18eece6d04c149b,Lula,Assembleia Geral da ONU,True
+BERTimbau-NLI,2,e30769910a70f162,Temer,Assembleia Geral da ONU,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,True
+BERTimbau-NLI,3,e30769910a70f162,Temer,Assembleia Geral da ONU,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,False
+BERTimbau-NLI,1,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,1a8dff414436b2d7,Dilma,Cúpula do Mercosul,True
+BERTimbau-NLI,2,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+BERTimbau-NLI,3,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,True
+BERTimbau-NLI,1,be147b1f4882b40e,Bolsonaro,Posse presidencial,1bf090fe5efbdd40,Dilma,Posse presidencial,True
+BERTimbau-NLI,2,be147b1f4882b40e,Bolsonaro,Posse presidencial,d1ed232f5193937b,FHC,Posse presidencial,True
+BERTimbau-NLI,3,be147b1f4882b40e,Bolsonaro,Posse presidencial,2bfd7a6421569e5a,FHC,Posse presidencial,True
+BERTimbau-NLI,1,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,30aef590230b93da,Lula,Cúpula do Mercosul,True
+BERTimbau-NLI,2,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,710e4c5b32eca776,Lula,Cúpula do Mercosul,True
+BERTimbau-NLI,3,cde33e21fdb54c7f,Bolsonaro,Cúpula do Mercosul,4f9ba8c5bd82f114,Temer,Cúpula do Mercosul,True
+BERTimbau-NLI,1,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,e30769910a70f162,Temer,Assembleia Geral da ONU,True
+BERTimbau-NLI,2,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,5ed4d41076a866d4,Collor,Assembleia Geral da ONU,True
+BERTimbau-NLI,3,d4a66e6c500892bb,Bolsonaro,Assembleia Geral da ONU,2ad8925dc5d0168a,Itamar,Cúpula do Mercosul,False

@@ -1,0 +1,19 @@
+{
+  "modelo": "E5-small",
+  "assinatura": "f044b1477fa77571e517",
+  "prefixo": "E5-small-f044b1477fa77571e517",
+  "discursos": 6032,
+  "passagens": 18051,
+  "dimensao": 384,
+  "especificacao": {
+    "repo": "intfloat/multilingual-e5-small",
+    "rev": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "onnx": "onnx/model_qint8_avx512_vnni.onnx",
+    "pooling": "media",
+    "prefixo": "query: ",
+    "limite_tokens": 160,
+    "versao_pooling": 3
+  },
+  "passagens_reaproveitadas": 17790,
+  "tempo_inferencia_segundos": 1.5
+}
